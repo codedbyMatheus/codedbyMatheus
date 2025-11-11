@@ -2,8 +2,6 @@
 
 Sou **desenvolvedor web back-end** atualmente trabalhando na **Questor**, onde sou responsável pela manutenção de projetos. Estou buscando expandir minhas habilidades e me tornar um **desenvolvedor full-stack**, explorando novas tecnologias, especialmente **JavaScript**, **React** e **Three.js**.
 
-![Banner](https://www.example.com/banner-image.png)
-
 ## 🛠️ Tecnologias e Ferramentas
 
 Essas são as principais tecnologias que uso no meu dia a dia:
