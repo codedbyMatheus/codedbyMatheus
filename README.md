@@ -1,29 +1,28 @@
-# Olá, eu sou o **Matheus Henrique** (a.k.a. **codedbyMatheus**) 👋
+## Olá, eu sou o Matheus Henrique 👋  (também conhecido como codedbyMatheus)
 
-Sou **desenvolvedor web back-end** atualmente trabalhando na **Questor**, onde sou responsável pela manutenção de projetos. Estou buscando expandir minhas habilidades e me tornar um **desenvolvedor full-stack**, explorando novas tecnologias, especialmente **JavaScript**, **React** e **Three.js**.
+Sou **desenvolvedor web back-end** na **Questor Sistemas** e estudante de **Análise e Desenvolvimento de Sistemas** no UniSENAI (SC). Atualmente meu foco é crescer rumo ao **desenvolvimento full stack**.
 
-## 🛠️ Tecnologias e Ferramentas
+No dia a dia trabalho com back-end, automação de processos e uso de IA no fluxo de desenvolvimento.
 
-Essas são as principais tecnologias que uso no meu dia a dia:
+### 🛠️ Tecnologias e ferramentas
 
-- **PHP** (minha linguagem principal para back-end)
-- **C#** (um pouco de experiência)
-- **JavaScript** (estou aprendendo!)
-- **React** (em breve vou me aprofundar!)
-- **Three.js** (meu próximo objetivo de aprendizado!)
+- **PHP** — minha principal linguagem no back-end
+- **C#** — usado nos projetos da Questor
+- **JavaScript** — em evolução rumo ao full stack
+- **Banco de dados:** SQL e MongoDB
+- **Ferramentas:** Docker e Git
+- **Programação Orientada a Objetos (POO)** e **automação de processos com IA**
 
-## 📚 Atualmente
+### 💼 No que estou trabalhando
 
-Atualmente, estou trabalhando na **Questor**, onde sou responsável por dar manutenção em **projetos web back-end** e estou buscando cada vez mais crescer para a área de **full-stack**.
+Na **Questor Sistemas** atuo com manutenção e desenvolvimento de projetos web back-end. Também trabalhei na **automação de tarefas com IA (Claude)**, criando skills para rodar de forma autônoma em um projeto novo.
 
-## 📫 Onde me encontrar
+### 📫 Onde me encontrar
 
-- **[LinkedIn](https://linkedin.com/in/matheus-henrique-58a083242?utm=source=share_via&utm_content=profile_medium=number_android)**
+- [LinkedIn](https://www.linkedin.com/in/matheus-henrique-58a083242/)
 
-## 🎹 Extras sobre mim
+### 🎹 Um pouco mais sobre mim
 
-Quando não estou codificando, adoro **tocar piano** 🎶 e me divertir com **jogos** 🎮. Eu acredito que essas atividades ajudam a manter minha mente criativa e focada!
+Quando não estou codificando, gosto de tocar piano 🎶 e jogar 🎮 — coisas que ajudam a manter a mente criativa e focada.
 
----
-
-🔧 **Estou sempre em busca de novos desafios, e adoraria conversar sobre tecnologia, desenvolvimento e muito mais!**
+🔧 Sempre aberto a novos desafios e a conversas sobre tecnologia e desenvolvimento!
